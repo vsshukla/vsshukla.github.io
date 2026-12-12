@@ -1,507 +1,226 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <meta name="description" content="" />
-    <meta name="author" content="" />
-    <title>Resume-Vikas shukla</title>
-    <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico" />
-    <!-- Font Awesome icons (free version)-->
-    <script src="https://use.fontawesome.com/releases/v5.13.0/js/all.js" crossorigin="anonymous"></script>
-    <!-- Google fonts-->
-    <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700" rel="stylesheet"
-        type="text/css" />
-    <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet" type="text/css" />
-    <!-- Core theme CSS (includes Bootstrap)-->
-    <link href="css/styles.css" rel="stylesheet" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vikas Shukla | Full-Stack GenAI Architect</title>
+<meta name="description" content="Vikas Shukla - Full-Stack GenAI Architect and Senior Tech Lead. Agentic AI, multi-agent systems, RAG, LLMOps, React, Node.js, TypeScript, Azure and AWS. Healthcare AI.">
+<link rel="icon" href="assets/img/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b1020;--panel:#121a30;--line:#22305a;--text:#e6ebf5;--muted:#9aa7c2;--accent:#5b8cff;--accent2:#22d3a6}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:980px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;background:rgba(11,16,32,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+nav b{font-weight:800}nav ul{display:flex;gap:22px;list-style:none}nav ul a{color:var(--muted);font-size:14px;font-weight:500}
+header{padding:72px 0 48px;display:flex;gap:40px;align-items:center}
+header img{width:170px;height:170px;border-radius:50%;object-fit:cover;border:3px solid var(--accent)}
+h1{font-size:44px;font-weight:800;line-height:1.1}
+.role{font-size:20px;color:var(--accent2);font-weight:600;margin:8px 0 14px}
+.lead{color:var(--muted);max-width:620px}
+.btns{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap}
+.btn{padding:10px 18px;border-radius:8px;font-weight:600;font-size:14px;border:1px solid var(--line);color:var(--text)}
+.btn.p{background:var(--accent);border-color:var(--accent);color:#fff}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:8px 0 56px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
+.stat b{display:block;font-size:28px;font-weight:800;color:var(--accent2)}.stat span{color:var(--muted);font-size:13px}
+section{padding:40px 0;border-top:1px solid var(--line)}
+h2{font-size:26px;font-weight:800;margin-bottom:22px}
+.job{margin-bottom:28px}.job h3{font-size:18px;font-weight:700}
+.meta{display:flex;justify-content:space-between;color:var(--muted);font-size:14px;margin-bottom:8px;flex-wrap:wrap;gap:8px}
+ul.b{padding-left:20px;color:#cfd7e8}ul.b li{margin-bottom:6px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px}
+.card h3{font-size:16px;font-weight:700;margin-bottom:6px}.card p{color:var(--muted);font-size:14px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.tag{font-size:12px;padding:4px 10px;border-radius:999px;background:#1a2547;color:#c9d5f2;border:1px solid var(--line)}
+.proj{margin:14px 0 18px;padding-left:14px;border-left:2px solid var(--line)}.proj h4{font-size:15px;font-weight:700;color:#dfe6f7;display:inline}.when{float:right;color:var(--muted);font-size:13px}.proj .tags{margin-top:8px}
+.sk{margin-bottom:16px}.sk b{display:block;font-size:14px;margin-bottom:6px;color:var(--accent2)}
+footer{padding:36px 0;color:var(--muted);font-size:14px;border-top:1px solid var(--line);text-align:center}
+@media(max-width:760px){header{flex-direction:column;text-align:center}.btns{justify-content:center}.stats,.grid{grid-template-columns:1fr 1fr}nav ul{display:none}h1{font-size:34px}}
+</style>
 </head>
+<body>
+<nav><div class="wrap"><b>Vikas Shukla</b><ul><li><a href="#experience">Experience</a></li><li><a href="#skills">Skills</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+<div class="wrap">
+<header>
+<img src="assets/img/profile2.jpg" alt="Vikas Shukla">
+<div>
+<h1>Vikas Shukla</h1>
+<div class="role">Full-Stack GenAI Architect · Senior Tech Lead</div>
+<p class="lead">I build GenAI products end to end, from the React/Node.js app to the AI agents behind it. ~10 years in software engineering, leading teams of 5–13 engineers on healthcare and life sciences platforms. AWS Certified Generative AI Developer – Professional.</p>
+<div class="btns">
+<a class="btn p" href="https://www.linkedin.com/in/vsshukla" target="_blank">LinkedIn</a>
+<a class="btn" href="https://github.com/vsshukla" target="_blank">GitHub</a>
+<a class="btn" href="mailto:vsshukla19@gmail.com">Email me</a>
+</div>
+</div>
+</header>
+<div class="stats">
+<div class="stat"><b>~10 yrs</b><span>Software engineering</span></div>
+<div class="stat"><b>5–13</b><span>Engineers led</span></div>
+<div class="stat"><b>90%</b><span>NL-to-SQL accuracy</span></div>
+<div class="stat"><b>50%</b><span>Less analysis time</span></div>
+</div>
 
-<body id="page-top">
-    <!-- Navigation-->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
-        <a class="navbar-brand js-scroll-trigger" href="#page-top"><span class="d-block d-lg-none">Vikas
-                Shukla</span><span class="d-none d-lg-block"><img
-                    class="img-fluid img-profile rounded-circle mx-auto mb-2" src="assets/img/profile2.jpg"
-                    alt="" /></span></a><button class="navbar-toggler" type="button" data-toggle="collapse"
-            data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
-            aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
-        <div class="collapse navbar-collapse" id="navbarSupportedContent">
-            <ul class="navbar-nav">
-                <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#about">About</a></li>
-                <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#experience">Experience</a></li>
-                <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#education">Education</a></li>
-                <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#skills">Skills</a></li>
-                <li class="nav-item">
-                    <a class="nav-link js-scroll-trigger" href="#projects">Projects</a>
-                </li>
-                <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#interests">Interests</a></li>
-                <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#awards">Resume</a></li>
+<section id="experience">
+<h2>Experience</h2>
 
-            </ul>
-        </div>
-    </nav>
-    <!-- Page Content-->
-    <div class="container-fluid p-0">
-        <!-- About-->
-        <section class="resume-section" id="about">
-            <div class="resume-section-content">
-                <h1 class="mb-0">Vikas Shukla</h1>
-                <p class="text-primary">Full Stack Developer, <br>Holding experience of 4.8 years</p>
-                <p>
-                    Currently Working at 
-                    <a href="https://www.easternenterprise.com/en/" target='_blank'>
-                        Eastern Enterprise, Pune 
-                    </a>
-                </p>
+<div class="job"><h3>Senior Tech Lead · CitiusTech Healthcare Technology</h3><div class="meta"><span>Pune · Healthcare &amp; life sciences clients, including US-based Genentech · Leading teams of 5–13 engineers</span><span>Apr 2024 – Present</span></div>
 
-                <!-- <div class="subheading mb-5">  REACT.JS | PHP | JAVASCRIPT ,
-                 <br> <a href="mailto:vssshukla19@gmail.com.com" class="text-secondary">vssshukla19@gmail.com</a>
-                 <br>
-                    <a href="tel:+919807905246" class="text-secondary">Call me at +91-980-790-5246</a>
-                </div> -->
-                <ul class="fa-ul mb-2">
-                    <li>
-                        <span class="fa-li"><i class="fa fa-phone-square text-warning" aria-hidden="true"></i></span>
-                        <a href="tel:+919807905246" class="text-secondary"><strong>+91 9807905246</strong></a>
-                    </li>
-                    <li>
-                        <span class="fa-li"><i class="fa fa-envelope text-warning" aria-hidden="true"></i></span>
-                        <a href="mailto:vssshukla19@gmail.com.com" class="text-secondary"><strong>vssshukla19@gmail.com</strong></a>
-                    </li>
-                    <li>
-                        <span class="fa-li"><i class="fa fa-address-book text-warning" aria-hidden="true"></i></span><strong>
-                        Bollywood Multiplex, Wadgaonsheri, Pune, Pin- 411014</strong>
-                    </li>
-                </ul>
+<div class="proj"><h4>Deephealth – Healthcare Worklist Platform</h4><span class="when">Jul 2026 – Oct 2026</span>
+<ul class="b">
+<li>Built and maintained Node.js/NestJS backend services for order ingestion and worklist processing, including schema-driven query logic.</li>
+<li>Built Angular and React features for worklist views, filters, presets and column customization.</li>
+<li>Implemented role-based and facility-based access control across worklists and field-level data.</li>
+<li>Debugged issues across the stack, from HL7/DICOM data ingestion to UI rendering.</li>
+<li>Helped migrate legacy exam-based workflows to a microservices and micro-frontend architecture.</li>
+</ul><div class="tags"><span class="tag">Node.js</span><span class="tag">NestJS</span><span class="tag">Angular</span><span class="tag">React</span><span class="tag">MongoDB</span><span class="tag">HL7/DICOM</span></div></div>
 
-                <p class="lead mt-5 mb-5 bs-callout bs-callout-danger">
-                    Software Developer <br>
-                    <strong>Languages:</strong> PHP, React Js <br> <strong>Database:</strong> MySQL, MS SERVER.<br> 
-                    <strong>Framework: </strong> Symfony, Laravel, CodeIgniter, Slim, Django. <br>
-                    <strong> CMS: </strong>Wordpress OpenCart. <br>
-                    <strong>Technologies:</strong> FFMPEG, SOX, LAMP, HTML, CSS, Bootstrap, Ajax, JQuery.
-                </p>
-                
-                <div class="social-icons">
-                    <a class="social-icon" href="https://www.linkedin.com/in/vikas-shukla-236840b2/"><i
-                            class="fab fa-linkedin-in"></i></a>
-                    <a class="social-icon" href="https://github.com/vsshukla"><i class="fab fa-github"></i></a>
-                    <a class="social-icon" href="skype:live:shuklavikas"><i class="fab fa-skype"></i></a>
-                    <!-- <a class="social-icon" href="#"><i class="fab fa-stack-overflow"></i></a> -->
-                    <!-- <a class="social-icon" href="#"><i class="fab fa-facebook-f"></i></a> -->
-                </div>
-            </div>
-        </section>
-        <hr class="m-0" />
-        <!-- Experience-->
-        <section class="resume-section" id="experience">
-            <div class="resume-section-content">
-                <h2 class="mb-2">Experience</h2>
-                <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                    <div class="flex-grow-1">
-                        <h3 class="mb-0">Software Developer</h3>
-                        <div class="subheading mb-3">eastern enterprise, pune</div>
-                        <p>Since April 2019 i am working here as a full stack developer and worked on various project
-                            such as ecommerce, API development, TaskTracker etc.</p>
-                        <h5>My responsibilities included:</h5>
-                        <ol>
-                            <li>
-                                Developing, Testing and Maintaining the code on server-side as well as client-side.
-                            </li>
-                            <li>
-                                Developing API interfaces between client and server.
-                            </li>
-                        </ol>
+<div class="proj"><h4>Deployable Solutions Platform – Enterprise Healthcare AI</h4><span class="when">Jan 2026 – Present</span>
+<ul class="b">
+<li>Built core components of a reusable platform and Python SDKs for Clinical &amp; Coding Recommendation, Med Data Intelligence and Healthcare Document Intelligence solutions.</li>
+<li>Developed backend APIs and AI workflows using FastAPI, Azure OpenAI, Clinical NLP, Azure AI Document Intelligence and PostgreSQL.</li>
+<li>Combined rule-based and LLM-based processing to balance accuracy, explainability and cost.</li>
+</ul><div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">Azure OpenAI</span><span class="tag">Clinical NLP</span><span class="tag">PostgreSQL</span></div></div>
 
-                        <h5>Technology I used here:</h5> Core PHP, Mysql, Symfony, React.js, jquery, Javascript, HTML,
-                        Bootstrap, css, less, sass, XML.
-                    </div>
+<div class="proj"><h4>Genentech-NED – AI-Driven Healthcare Analytics Platform</h4><span class="when">Oct 2025 – Jun 2026</span>
+<ul class="b">
+<li>Led development of an AI-powered platform for querying and visualizing epidemiological data, using Angular, Node.js, Python and TypeScript.</li>
+<li>Architected a CrewAI multi-agent system that converts natural-language questions into optimized Snowflake SQL across multiple data tables: <b>90% SQL accuracy</b>, queries generated within seconds.</li>
+<li>Cut end-user analysis time by <b>50%</b> with clinically relevant insights and statistical context.</li>
+<li>Built reusable UI components and state management integrated with backend services and AI pipelines; developed REST APIs connecting AI services, dashboards and healthcare modules.</li>
+<li>Maintained 90%+ test coverage with Jest; worked closely with data engineering, backend and QA teams.</li>
+</ul><div class="tags"><span class="tag">CrewAI</span><span class="tag">Snowflake</span><span class="tag">Python</span><span class="tag">Node.js</span><span class="tag">Angular</span><span class="tag">TypeScript</span></div></div>
 
-                    <div class="flex-shrink-0"><span class="text-primary">April 2019 - Present</span></div>
-                </div>
+<div class="proj"><h4>Quality &amp; Trust Framework – GenAI Evaluation Platform</h4><span class="when">Sep 2025 – Dec 2025</span>
+<ul class="b">
+<li>Built FastAPI services to automatically evaluate and monitor GenAI outputs in healthcare workflows.</li>
+<li>Implemented checks for hallucination, bias, toxicity, relevance, accuracy and latency using RAGAS, DeepEval and UpTrain.</li>
+<li>Integrated Azure OpenAI, OpenAI, Anthropic and Hugging Face models through LangChain and LiteLLM.</li>
+</ul><div class="tags"><span class="tag">RAGAS</span><span class="tag">DeepEval</span><span class="tag">UpTrain</span><span class="tag">LiteLLM</span><span class="tag">LangChain</span></div></div>
 
-                <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                    <div class="flex-grow-1">
-                        <h3 class="mb-0">Senior Software Developer</h3>
-                        <div class="subheading mb-3">3rd eye advisory, lucknow </div>
-                        <p>
-                            This is an ADVISORY firm where i play a vital role to handle IT department and monitor
-                            various running project. I worked on project such as HRMS, School/Collage ERP, Ecommerce
-                            applications, Accounting System etc.
-                        </p>
-                        <p class="subheading">My responsibilities included:</p>
-                        <ol>
-                            <li>
-                                Developing and maintaining the code on server-side as well as client-side.
-                            </li>
-                            <li>
-                                Create strategy to achieve the client requirement and resolve client's query.
-                            </li>
-                            <li>
-                                Maintaining, Monitor projects and used resources.
-                            </li>
-                            <li>
-                                Application's Architectural Design.
-                            </li>
-                            <li>
-                                Create SRS Documentation.
-                            </li>
-                            <li>
-                                Client handling and provide project details.
-                            </li>
-                            <li>
-                                Training juniors and freshers.
-                            </li>
-                        </ol>
-                        <p class="subheading">Technology I used here:</p> Core PHP, Mysql, Codeigniter, Zend, jquery,
-                        Javascript, Bootstrap, CSS, HTML, Tableau Dashboard.
-                    </div>
-                    <div class="flex-shrink-0"><span class="text-primary">March 2018 - April 2019</span></div>
-                </div>
+<div class="proj"><h4>Agentic AI-Based SDLC Automation</h4><span class="when">Jun 2025 – Sep 2025</span>
+<ul class="b">
+<li>Built Python and FastAPI APIs for LLM-powered software development lifecycle automation.</li>
+<li>Orchestrated LangGraph agents with OpenAI and LangChain to generate requirement documents, generate code and enhance existing code.</li>
+<li>Implemented AI-assisted code review and debugging workflows.</li>
+</ul><div class="tags"><span class="tag">LangGraph</span><span class="tag">LangChain</span><span class="tag">OpenAI</span><span class="tag">FastAPI</span></div></div>
 
-                <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                    <div class="flex-grow-1">
-                        <h3 class="mb-0">Senior Software Developer</h3>
-                        <div class="subheading mb-3">Coding brains Softer solutions, Lucknow</div>
-                        <p>Coding brains is a U.S. based company where people works in night-shift. I was Designated as
-                            Software developer and later promoted as Sr. Software Developer. Here i play role to handel
-                            PHP team and Mobile applications team (native and hybrid). </p>
-                        <h5>My responsibilities included:</h5>
-                        <ol>
-                            <li>
-                                Developing and maintaining the server side.
-                            </li>
-                            <li>
-                                API (REST) Development for mobile application.
-                            </li>
-                            <li>
-                                Application's Architectural Design.
-                            </li>
-                            <li>
-                                Creating and Maintaining Database.
-                            </li>
-                            <li>
-                                Create web based application.
-                            </li>
-                            <li>
-                                Training new joining developers.
-                            </li>
-                        </ol>
-                        <h5>Technology I used here:</h5> Core PHP, Mysql, Postgresql, Laravel, Codeigniter, React.js,
-                        jquery, Javascript, SOX API, FFMPEG, Three.js, Tableau API etc.
-                    </div>
-                    <div class="flex-shrink-0"><span class="text-primary">Octuber 2016 - Feb 2018</span></div>
-                </div>
-                <div class="d-flex flex-column flex-md-row justify-content-between">
-                    <div class="flex-grow-1">
-                        <h3 class="mb-0">Software Developer</h3>
-                        <div class="subheading mb-3">Life Infotech Pvt. Ltd, Lucknow</div>
-                        <p>Here I started my career as trainee and promoted as software developer. I worked on various
-                            project such as ERP system, web application and on API's.</p>
+<div class="proj"><h4>Medical Document Information Extraction</h4><span class="when">Mar 2025 – May 2025</span>
+<ul class="b">
+<li>Built a GenAI application that extracts structured key-value data from scanned and handwritten medical documents.</li>
+<li>Combined OCR and LLM-based extraction using Azure AI Document Intelligence and Azure OpenAI (GPT-4o).</li>
+</ul><div class="tags"><span class="tag">Azure AI Document Intelligence</span><span class="tag">GPT-4o</span><span class="tag">Python</span></div></div>
 
-                        <h5>My responsibilities included:</h5>
-                        <ol>
-                            <li>
-                                Developing and maintaining the server side Code.
-                            </li>
-                            <li>
-                                API (REST) Development for mobile application.
-                            </li>
-                            <li>
-                                Application's Architectural Design.
-                            </li>
-                            <li>
-                                Creating and Maintaining Database
-                            </li>
-                            <li>
-                                Create web based application.
-                            </li>
-                        </ol>
-                        <h5>Technology I used here:</h5> Core PHP, Mysql, Codeigniter, jquery, Javascript, Bootstarp,
-                        HTML, CSS.
+<div class="proj"><h4>DH-Admin – Healthcare Administration Portal</h4><span class="when">Oct 2024 – Oct 2025</span>
+<ul class="b">
+<li>Led the UI team for a healthcare admin web app that manages practices, surgical and diagnostic facilities, medical devices and user roles.</li>
+<li>Owned frontend architecture, reusable component design and Redux state management.</li>
+<li>Delivered facility mapping, surgeon association and secure access to patient medical records.</li>
+<li>Achieved <b>95% test coverage</b> with Jest and reduced load times through code splitting and efficient rendering.</li>
+<li>Made the app responsive and accessible for surgeons, admins and healthcare staff.</li>
+</ul><div class="tags"><span class="tag">React</span><span class="tag">Redux</span><span class="tag">TypeScript</span><span class="tag">Jest</span><span class="tag">Husky</span></div></div>
+</div>
 
-                    </div>
-                    <div class="flex-shrink-0"><span class="text-primary">June 2015- August 2016</span></div>
-                </div>
-            </div>
-        </section>
+<div class="job"><h3>Senior Tech Lead · OpenGov India</h3><div class="meta"><span>Pune · US GovTech SaaS</span><span>Oct 2021 – Nov 2023</span></div>
+<div class="job" style="margin:4px 0 10px"><h3 style="font-size:16px">Tech Lead · Xoriant Solutions (client: OpenGov)</h3><div class="meta"><span>Pune</span><span>Sep 2020 – Oct 2021</span></div></div>
+<div class="proj"><h4>OpenGov USA – Government Budgeting &amp; Planning Platform</h4><span class="when">Sep 2020 – Nov 2023</span>
+<ul class="b">
+<li>Led full-stack development of a cloud tool that US government bodies use for budgeting and next-year financial planning.</li>
+<li>Designed and optimized MongoDB schemas, and built Express.js REST and GraphQL (Hasura, Apollo) APIs with business rules, validation and error handling.</li>
+<li>Built responsive React and Redux interfaces with reusable components and faster load times.</li>
+<li>Set up CI/CD pipelines with Jenkins and GitHub Actions to automate build, test and deployment.</li>
+<li>Wrote unit and integration tests with Jest and Enzyme; ran code reviews and mentored team members.</li>
+<li>Maintained documentation for code, APIs and deployments to speed up onboarding.</li>
+</ul><div class="tags"><span class="tag">Node.js</span><span class="tag">React</span><span class="tag">Redux</span><span class="tag">TypeScript</span><span class="tag">KafkaJS</span><span class="tag">GraphQL</span><span class="tag">Hasura</span><span class="tag">MongoDB</span><span class="tag">Docker</span><span class="tag">AWS</span><span class="tag">Okta</span></div></div>
+</div>
 
-        <hr class="m-0" />
-        <!-- Education-->
-        <section class="resume-section" id="education">
-            <div class="resume-section-content">
-                <h2 class="mb-5">Education</h2>
-                <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                    <div class="flex-grow-1">
-                        <h3 class="mb-0">LPU University</h3>
-                        <div class="subheading mb-3">Bachelor of Technology (b.tech)</div>
-                        <div>Computer Science</div>
-                        <p>GPA: 7.43</p>
-                    </div>
-                    <div class="flex-shrink-0"><span class="text-primary">June 2011 - May 2015</span></div>
-                </div>
-                <div class="d-flex flex-column flex-md-row justify-content-between">
-                    <div class="flex-grow-1">
-                        <h3 class="mb-0">UP Board Allahabad</h3>
-                        <div class="subheading mb-3">HSC (12th)</div>
-                        <p>Percentage: 65%</p>
-                    </div>
-                    <div class="flex-shrink-0"><span class="text-primary">June 2009 - May 2011</span></div>
-                </div>
-                <div class="d-flex flex-column flex-md-row justify-content-between">
-                    <div class="flex-grow-1">
-                        <h3 class="mb-0">UP Board Allahabad</h3>
-                        <div class="subheading mb-3">SSC (10th)</div>
-                        <p>Percentage: 60%</p>
-                    </div>
-                    <div class="flex-shrink-0"><span class="text-primary">June 2007 - May 2009</span></div>
-                </div>
-            </div>
-        </section>
-        <hr class="m-0" />
-        <!-- Skills-->
-        <section class="resume-section" id="skills">
-            <div class="resume-section-content">
-                <h2 class="mb-5">Skills</h2>
-                <div class="subheading mb-3">Programming Languages & Tools</div>
-                <ul class="list-inline dev-icons">
-                    <li class="list-inline-item"><i class="fab fa-php"></i></li>
-                    <li class="list-inline-item"><i class="fab fa-symfony"></i></li>
-                    <li class="list-inline-item"><i class="fab fa-laravel"></i></li>
-                    <li class="list-inline-item"><i class="fas fa-fire"></i></li>
-                    <li class="list-inline-item"><img class="mb-2" src="assets/img/mysql.png" alt=""></i></li>
-                    <li class="list-inline-item"><i class="fab fa-react"></i></li>
-                    <li class="list-inline-item"><i class="fab fa-js-square"></i></li>
-                    <li class="list-inline-item"><i class="fab fa-github"></i></li>
-                    <li class="list-inline-item"><i class="fab fa-html5"></i></li>
-                    <li class="list-inline-item"><i class="fab fa-bootstrap"></i></li>
-                    <li class="list-inline-item"><i class="fab fa-css3-alt"></i></li>
-                    <li class="list-inline-item"><i class="fab fa-sass"></i></li>
-                    <li class="list-inline-item"><i class="fab fa-less"></i></li>
-                    <li class="list-inline-item"><i class="fab fa-ubuntu"></i></li>
-                </ul>
-                <div class="subheading mb-3">Workflow & Responsibilities</div>
-                <ul class="fa-ul mb-0">
-                    <li>
-                        <i class="fa-li fa fa-check"></i>Understanding the requirements from client.
-                    </li>
-                    <li>
-                        <i class="fa-li fa fa-check"></i>Flow chart and database designing
-                    </li>
-                    <li>
-                        <i class="fa-li fa fa-check"></i>Divide the whole project into the modules.
-                    </li>
-                    <li>
-                        <i class="fa-li fa fa-check"></i>Prepare the team accordingly.
-                    </li>
-                    <li>
-                        <i class="fa-li fa fa-check"></i>Writing clean, high standard code, in a timely and scalable way
-                    </li>
-                    <li>
-                        <i class="fa-li fa fa-check"></i>Produce detailed specifications
-                    </li>
-                    <li>
-                        <i class="fa-li fa fa-check"></i>Troubleshoot, test and maintain the core product software and databases to ensure strong optimization and functionality
-                    </li>
-                    <li>
-                        <i class="fa-li fa fa-check"></i>Contribute in all phases of the development lifecycle
-                    </li>
-                    <li>
-                        <i class="fa-li fa fa-check"></i>Follow industry best practices
-                    </li>
-                    <li>
-                        <i class="fa-li fa fa-check"></i>Develop and deploy new features to facilitate related procedures and tools if necessary
-                    </li>
-                </ul>
-                <div class="subheading mb-3 mt-3">Interpersonal​ ​Skills:</div>
-                <p class="mb-0">- Always willing to learn and work on new technologies.</p>
-                <p class="mb-0">- Determination loyalty towards commitments.</p>
-                <p class="mb-0">- Adaptable and Quick learner.</p>
-                <p class="mb-0">- Apart from being a software developer, I also enjoy playing football in my free time.
-                    I also like to ride long distances on my bike.</p>
-            </div>
-        </section>
+<div class="job"><h3>Senior Software Developer · Eastern Enterprise</h3><div class="meta"><span>Pune · Netherlands-based clients</span><span>Apr 2019 – Jun 2020</span></div>
+<div class="proj"><h4>ACSI – Camping &amp; Travel Platform (The Netherlands)</h4>
+<ul class="b">
+<li>Built software to organize camping sites, trips, travel, hotel booking and ready-made camping accommodation across Europe.</li>
+<li>Implemented RESTful APIs and reusable React/Redux UI components with optimized load times.</li>
+<li>Secured endpoints and sensitive data with authentication and access control; integrated MongoDB and MySQL.</li>
+<li>Wrote unit and integration tests with Jest and Enzyme.</li>
+</ul></div>
+<div class="proj"><h4>Bizaline (The Netherlands)</h4>
+<ul class="b"><li>Built UI modules for the campsite portal and task/time tracking, with RESTful APIs, authentication and MongoDB integration.</li></ul></div>
+<div class="proj"><h4>Other client projects</h4>
+<ul class="b">
+<li><b>MulData BV:</b> API integrations with external financial packages (Snelstart, Exact, Twinfield) and dynamic form generation.</li>
+<li><b>HighJob:</b> job portal for Netherlands users, with adapters and APIs consuming XML data (Symfony).</li>
+<li><b>Media Artist:</b> new modules and support for e-commerce, spa, automobile service and hospitality applications (Yii, MySQL, Docker, AWS).</li>
+</ul></div>
+<div class="tags"><span class="tag">Node.js</span><span class="tag">React</span><span class="tag">Redux</span><span class="tag">TypeScript</span><span class="tag">MongoDB</span><span class="tag">MySQL</span><span class="tag">PHP</span><span class="tag">Symfony</span></div>
+</div>
 
-        <!-- porjects -->
-        <hr class="m-0">
-        <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="projects">
-            <div class="w-100">
-                <h2 class="mb-5">Projects</h2>
-                <company>
-                    <h4 class="mb-3"> <i class="fas fa-laptop-house"></i>
-                        <!-- Eastern Enterprise (<small> current</small>) -->
-                         Latest Projects
-                    </h4>
+<div class="job"><h3>Senior Software Developer · Coding Brains Software Solutions</h3><div class="meta"><span>Lucknow · US-based company</span><span>Sep 2016 – Apr 2018</span></div>
+<div class="proj"><h4>Instamelody – iOS Music Composition App</h4>
+<ul class="b">
+<li>Built REST APIs for an iOS app where users record, autotune and compose music.</li>
+<li>Secured endpoints with authentication and access control; integrated MySQL for data storage.</li>
+<li>Led the PHP and mobile API team and trained new developers.</li>
+</ul><div class="tags"><span class="tag">Node.js</span><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">FFmpeg</span><span class="tag">SoX</span></div></div>
+</div>
 
-                    <div class="mb-3">
-                        <div class="lead mb-1 text-primary">Media Artist Project</div>
-                        <ul class="fa-ul mb-1">
-                            <li class="mb-2">
-                                <i class="fa-li fa fa-info-circle text-primary"></i>
-                                This project has a variety of another project (e.g. e-commerce, spa, automobile service,
-                                hospitality application etc). In this project, we develop new module and provide support
-                                for the existing module.
-                            </li>
-                            <li>
-                                <i class="fa-li fa fa-code text-primary"></i>
-                                Yii 1.1 framework, MySql, XML, Less, Docker, AWS
-                            </li>
-                        </ul>
-                    </div>
+<div class="job"><h3>Software Developer · Life Infotech Pvt. Ltd.</h3><div class="meta"><span>Lucknow</span><span>Jun 2015 – Jul 2016</span></div>
+<div class="proj"><h4>Encardio Rite – HRM System</h4>
+<ul class="b">
+<li>Built the admin dashboard UI and REST APIs for an HRM portal covering finance, payroll, attendance, recruitment, leave and talent management.</li>
+<li>Integrated a fingerprint-based biometric attendance system with the payroll and attendance modules.</li>
+</ul><div class="tags"><span class="tag">Node.js</span><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">Bootstrap</span></div></div>
+</div>
+</section>
 
-                    <div class="mb-3">
-                        <div class="lead mb-1 text-primary">Bizaline</div>
+<section id="skills">
+<h2>Skills</h2>
+<div class="sk"><b>GenAI</b><div class="tags"><span class="tag">Agentic AI</span><span class="tag">Multi-Agent Systems</span><span class="tag">RAG</span><span class="tag">NL-to-SQL</span><span class="tag">Prompt Engineering</span><span class="tag">LLM Evaluation</span><span class="tag">MCP</span></div></div>
+<div class="sk"><b>AI frameworks &amp; LLMOps</b><div class="tags"><span class="tag">CrewAI</span><span class="tag">LangChain</span><span class="tag">LangGraph</span><span class="tag">LlamaIndex</span><span class="tag">AutoGen</span><span class="tag">Google ADK</span><span class="tag">LiteLLM</span><span class="tag">LangSmith</span><span class="tag">Langfuse</span><span class="tag">RAGAS</span><span class="tag">DeepEval</span></div></div>
+<div class="sk"><b>LLMs &amp; cloud AI</b><div class="tags"><span class="tag">Azure OpenAI</span><span class="tag">OpenAI</span><span class="tag">Anthropic Claude</span><span class="tag">Google Gemini</span><span class="tag">Ollama</span><span class="tag">AWS Bedrock</span><span class="tag">SageMaker</span><span class="tag">Azure AI Search</span></div></div>
+<div class="sk"><b>Full-stack</b><div class="tags"><span class="tag">TypeScript</span><span class="tag">JavaScript</span><span class="tag">Python</span><span class="tag">React</span><span class="tag">Redux</span><span class="tag">Angular</span><span class="tag">Vite</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">NestJS</span><span class="tag">FastAPI</span><span class="tag">GraphQL</span><span class="tag">gRPC</span></div></div>
+<div class="sk"><b>Data &amp; DevOps</b><div class="tags"><span class="tag">PostgreSQL</span><span class="tag">MongoDB</span><span class="tag">MySQL</span><span class="tag">Snowflake</span><span class="tag">Kafka</span><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">AWS</span><span class="tag">Azure</span><span class="tag">GCP</span><span class="tag">GitHub Actions</span><span class="tag">Prometheus</span><span class="tag">Grafana</span></div></div>
+</section>
 
-                        <ul class="fa-ul mb-1">
-                            <li class="mb-2">
-                                <i class="fa-li fa fa-info-circle text-primary"></i>
-                                This is task and time tracker project to keep record of expended time on a particular
-                                Task.
-                            </li>
-                            <!-- <li>
-                                <i class="fa-li fa fa-code text-primary"></i>
-                               Core PHP, Mysql, Bootstrap.
-                            </li> -->
-                            <h5 class="mb-3">Technology Used:</h5>
-                        <ul class="fa-ul mb-0">
-                            <li>
-                                <span class="fa-li"><i class="fas fa-magic"></i></span>  React.js, Redux.js, Moment.js, CSS3, JS, JQuery,
-                            </li>
-                            <li>
-                                <span class="fa-li"><i class="fas fa-server"></i></span>PHP 7.3, MySQL.
-                            </li>
-                            <li>
-                                <span class="fa-li"><i class="fas fa-tools"></i></span>GitLab.
-                            </li>
-                        </ul>
-                        </ul>
-                    </div>
+<section id="education">
+<h2>Education &amp; Certification</h2>
+<div class="job"><h3>AWS Certified Generative AI Developer – Professional</h3><div class="meta"><span>Amazon Web Services · Early Adopter</span><span>Apr 2026 – Apr 2029</span></div></div>
+<div class="job"><h3>B.Tech, Computer Science and Engineering</h3><div class="meta"><span>Lovely Professional University (LPU), Punjab · GPA 7.43</span><span>2011 – 2015</span></div></div>
+<div class="job"><h3>HSC (12th)</h3><div class="meta"><span>UP Board, Allahabad</span><span>2009 – 2011</span></div></div>
+<div class="job"><h3>SSC (10th)</h3><div class="meta"><span>UP Board, Allahabad</span><span>2007 – 2009</span></div></div>
+</section>
 
-                    <div class="mb-3">
-                        <div class="lead mb-1 text-primary">Phantombuster Challenge Project</div>
-                        <ul class="fa-ul mb-1">
-                            <li class="mb-2">
-                                <i class="fa-li fa fa-info-circle text-primary"></i>
-                                This was a CLI based challenge project which is built on core PHP and using the Symfony
-                                framework's console component. In this project, I used the repository pattern and ideal
-                                coding standards for PHP.
-                            </li>
-                            <!-- <li>
-                                <i class="fa-li fa fa-code text-primary"></i>
-                                Core PHP, Mysql, Phantombuster API, Guzzlehttp Client, PHPUnit.
-                            </li> -->
+<section id="leadership">
+<h2>How I Work</h2>
+<ul class="b">
+<li>Turn client requirements into architecture, data models and clear module plans.</li>
+<li>Build and lead teams, split work into modules and own delivery from design to production.</li>
+<li>Write clean, tested, scalable code and set coding standards through code reviews.</li>
+<li>Choose the right mix of rule-based logic and LLMs to balance accuracy, explainability and cost.</li>
+<li>Troubleshoot production issues across the stack and keep systems reliable.</li>
+<li>Mentor developers and keep learning new technologies.</li>
+</ul>
+</section>
 
-                            <h5 class="mb-3">Technology Used:</h5>
-                            <ul class="fa-ul mb-0">
-                                <li>
-                                    <span class="fa-li"><i class="fas fa-server"></i></span>PHP 7.3, MySQL, Guzzlehttp Client, PHPUnit, Phantombuster API.
-                                </li>
-                                <li>
-                                    <span class="fa-li"><i class="fas fa-tools"></i></span>GitLab.
-                                </li>
-                            </ul>
-                        </ul>
-                    </div>
+<section id="interests">
+<h2>Interests</h2>
+<p class="lead">Outside work I enjoy playing football and long-distance bike rides, and I spend a lot of my free time exploring new developments in GenAI and agentic AI.</p>
+</section>
 
-                    <div class="mb-3">
-                        <div class="lead mb-1 text-primary">MulData</div>
-                        <ul class="fa-ul mb-1">
-                            <li class="mb-2">
-                                <i class="fa-li fa fa-info-circle text-primary"></i>
-                                In this project I was working as a full time resource for our dutch client MulData BV.I
-                                created API interfaces for external financial packages(Snelstart, Exact, Twinfield),
-                                Create and validate dynamic html element with php and json.
-                            </li>
-                            <h5 class="mb-3">Technology Used:</h5>
-                        <ul class="fa-ul mb-0">
-                            <li>
-                                <span class="fa-li"><i class="fas fa-magic text-primary"></i></span> HTML5, CSS3, JS, JQuery,
-                            </li>
-                            <li>
-                                <span class="fa-li"><i class="fas fa-server text-primary"></i></span>PHP 7.3, MySQL.
-                            </li>
-                            <li>
-                                <span class="fa-li"><i class="fas fa-tools text-primary"></i></span>GitLab.
-                            </li>
-                        </ul>
-                        </ul>
-                    </div>
-
-                    <div class="mb-3">
-                        <div class="lead mb-1 text-primary">HighJob <a class="ml-1" href="https://www.hijob.me/"
-                                target="_blank">
-                                <i class="fas fa-external-link-square-alt fa-sm"></i></a>
-                        </div>
-                        <ul class="fa-ul mb-1">
-                            <li class="mb-2">
-                                <i class="fa-li fa fa-info-circle text-primary"></i>
-                                This is a Job portal for Netherland user. In this project, we have created adapter, and
-                                API, and consume XML format data to display information on a web page.</li>
-                            <li>
-                       
-                        <!-- <h5>Technology</h5>  
-                              <ul class="fa-ul mb-1">
-                              <li>
-                                <i class="fa-li fa fa-code"></i>
-                                Symfony 4.3, Bootstrap, jQuery, XML.
-                            </li>
-                            </ul> -->
-                        <h5 class="mb-3">Technology Used:</h5>
-                        <ul class="fa-ul mb-0">
-                            <li>
-                                <span class="fa-li"><i class="fas fa-magic text-primary"></i></span> HTML5, CSS3, JS, JQuery,
-                            </li>
-                            <li>
-                                <span class="fa-li"><i class="fas fa-server text-primary"></i></span>PHP 7, Symfony, MySQL.
-                            </li>
-                            <li>
-                                <span class="fa-li"><i class="fas fa-tools text-primary"></i></span>GitLab.
-                            </li>
-                        </ul>
-                    </ul>
-                    </div>
-                </company>
-
-                <div class="mt-5">
-                   <a href="projectList.html" class="text-primary h3">More Projects 
-                        <i class="fas fa-external-link-square-alt fa-sm"></i> </a> 
-                </div>
-            </div>
-        </section>
-
-        <hr class="m-0" />
-        <!-- Interests-->
-        <section class="resume-section" id="interests">
-            <div class="resume-section-content">
-                <h2 class="mb-5">Interests</h2>
-                <p>Apart from being a web developer, I enjoy most of my time being outdoors. In the winter, I am an avid
-                    skier and novice ice climber. During the warmer months here in Colorado, I enjoy mountain biking,
-                    free climbing, and kayaking.</p>
-                <p class="mb-0">When forced indoors, I follow a number of sci-fi and fantasy genre movies and television
-                    shows, I am an aspiring chef, and I spend a large amount of my free time exploring the latest
-                    technology advancements in the front-end web development world.</p>
-            </div>
-        </section>
-        <hr class="m-0" />
-        <!-- Awards-->
-        <section class="resume-section" id="awards">
-            <div class="resume-section-content">
-                <h2 class="mb-5">Download Resume  </h2>
-                <a href="assets/resume.pdf" target="_blank">
-                    <img src="assets/resume.png" class="img-thumbnail" data-toggle="tooltip" data-placement="top" title="Click to download resume!" alt="download Resume"></a>
-            </div>
-            
-        </section>
-    </div>
-    <!-- Bootstrap core JS-->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.bundle.min.js"></script>
-    <!-- Third party plugin JS-->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-easing/1.4.1/jquery.easing.min.js"></script>
-    <!-- Core theme JS-->
-    <script src="js/scripts.js"></script>
+<section id="contact">
+<h2>Contact</h2>
+<p class="lead">Happy to talk about GenAI architecture, agentic AI and healthcare AI.</p>
+<div class="btns">
+<a class="btn p" href="mailto:vsshukla19@gmail.com">vsshukla19@gmail.com</a>
+<a class="btn" href="https://www.linkedin.com/in/vsshukla" target="_blank">LinkedIn</a>
+<a class="btn" href="https://github.com/vsshukla" target="_blank">GitHub</a>
+</div>
+</section>
+</div>
+<footer>© 2026 Vikas Shukla</footer>
 </body>
-
 </html>
